@@ -1,0 +1,11 @@
+dia,data,sol,agua,feijao_a_cm,feijao_b_cm,feijao_c_cm,feijao_d_cm,feijao_e_cm,feijao_f_cm,vivos,descricao
+1,27/03/2026,sim,sim,0,0,0,0,0,0,6,Nada acontece
+2,28/03/2026,sim,sim,0,0,0,0,0,0,6,1 dos feijoes comecou a nascer
+3,29/03/2026,sim,sim,2,2,2,1,0,0,6,3 feijoes com 2cm cada; 1 com 1cm; 2 ainda fechados
+4,30/03/2026,sim,sim,3,3,3,1,0,0,6,3 feijoes com 3cm; 1 com 1cm; 2 ainda fechados
+5,31/03/2026,sim,sim,9,5,5,1,1,0,6,1 com 9cm; 2 com 5cm; 2 com 1cm; 1 fechado
+6,01/04/2026,sim,sim,10,9,9,9,1,0,6,1 com 10cm; 3 com 9cm; 1 com 1cm; 1 fechado
+7,02/04/2026,sim,sim,16,12,12,9,3,0,6,Maior com 16cm e folhas nascendo; 2 com 12cm; 1 com 9cm; 1 com 3cm; 1 fechado
+8,03/04/2026,sim,sim,22,17,17,15,3,,5,Maior com 22cm e folhas; 2 com 17cm; 1 com 15cm; 1 com 3cm; ultimo morreu
+9,04/04/2026,sim,sim,31,30,30,20,3,,5,
+10,05/04/2026,sim,sim,,,,,,,,
